@@ -20,20 +20,15 @@ Each tool encodes a specific discipline from a reference book or domain into reu
 Tools become available in **every project**, and slash commands are suggested whenever you type `/` in any Claude Code session.
 
 ```bash
-git clone https://github.com/<your-username>/rooma-claude.git
+git clone https://github.com/zunnurs01/rooma-claude.git
 cd rooma-claude
-
-# Symlink into ~/.claude/ so git pull updates flow through automatically
-for f in .claude/agents/*.md;   do ln -sf "$(realpath $f)" ~/.claude/agents/;   done
-for f in .claude/commands/*.md; do ln -sf "$(realpath $f)" ~/.claude/commands/; done
-for d in .claude/skills/*/;     do ln -sfn "$(realpath $d)" ~/.claude/skills/;  done
+./install.sh
 ```
 
 To update later:
 ```bash
-cd rooma-claude && git pull
+cd rooma-claude && git pull && ./install.sh
 ```
-No re-linking needed — symlinks keep pointing to the updated files.
 
 ### Option 2 — Single project
 
