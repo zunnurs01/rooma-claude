@@ -20,6 +20,7 @@ Navigation index for all Claude tools in this project.
 |---|---|---|
 | `api-` | API lifecycle, design, governance | Book 1 |
 | `react-` | React component patterns, performance, rendering | Book 2 |
+| `ui-` | UI design: hierarchy, color, typography, polish | Book 3 |
 
 ---
 
@@ -87,6 +88,37 @@ Navigation index for all Claude tools in this project.
 | `.claude/templates/react-component.md` | Functional component scaffold (TypeScript + hooks) |
 | `.claude/templates/react-hook.md` | Custom hook scaffold |
 | `.claude/templates/react-perf-checklist.md` | Performance optimization checklist |
+
+---
+
+## Book 3 — Refactoring UI
+
+### Skills (auto-loaded, lean)
+| Skill | Triggers on |
+|---|---|
+| `ui-hierarchy` | Visual hierarchy, sizing, weight, contrast, spatial relationships |
+| `ui-color` | Color palettes, HSL, design tokens, theming |
+| `ui-typography` | Font choices, type scales, line-height, letter spacing |
+
+### Agents (on-demand)
+| Agent | Use when |
+|---|---|
+| `@ui-designer` | Full UI audit: hierarchy, color, spacing, typography (scored 0–100) |
+| `@ui-polisher` | Finishing touches on a structurally sound UI: shadows, radius, interactions |
+| `@ui-color-architect` | Build a complete HSL color system from scratch |
+
+### Commands (on-demand)
+| Command | Use when |
+|---|---|
+| `/ui-audit [screen]` | Audit a component or screen for design quality |
+| `/ui-color [description]` | Generate a full color palette with 9-shade scales |
+| `/ui-polish [component]` | Apply finishing touches to an existing component |
+
+### Templates (on-demand)
+| Template | Use for |
+|---|---|
+| `.claude/templates/ui-color-scale.md` | HSL color scale scaffold (50–900, CSS + Tailwind) |
+| `.claude/templates/ui-spacing-scale.md` | Spacing and type scale scaffold |
 
 ---
 
