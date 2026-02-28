@@ -15,13 +15,58 @@ Each tool encodes a specific discipline from a reference book or domain into reu
 
 ## Installation
 
+### Option 1 — Global (recommended)
+
+Tools become available in **every project**, and slash commands are suggested whenever you type `/` in any Claude Code session.
+
+```bash
+git clone https://github.com/<your-username>/rooma-claude.git
+cd rooma-claude
+
+# Symlink into ~/.claude/ so git pull updates flow through automatically
+for f in .claude/agents/*.md;   do ln -sf "$(realpath $f)" ~/.claude/agents/;   done
+for f in .claude/commands/*.md; do ln -sf "$(realpath $f)" ~/.claude/commands/; done
+for d in .claude/skills/*/;     do ln -sfn "$(realpath $d)" ~/.claude/skills/;  done
+```
+
+To update later:
+```bash
+cd rooma-claude && git pull
+```
+No re-linking needed — symlinks keep pointing to the updated files.
+
+### Option 2 — Single project
+
+Copy the `.claude/` directory into any existing project:
+
+```bash
+cp -r .claude/ /path/to/your-project/
+```
+
+Tools are then available only when Claude Code is opened inside that project.
+
+### Option 3 — Explore in isolation
+
+Clone and open Claude Code inside the repo itself:
+
 ```bash
 git clone https://github.com/<your-username>/rooma-claude.git
 cd rooma-claude
 claude
 ```
 
-That's it. Claude Code automatically loads all tools from the `.claude/` directory when you open it inside the repo.
+---
+
+## How Slash Command Suggestions Work
+
+Claude Code automatically discovers commands from two locations:
+
+| Location | Scope |
+|----------|-------|
+| `~/.claude/commands/` | All projects (global) |
+| `.claude/commands/` | Current project only |
+
+Type `/` in any Claude Code session and all available commands appear as suggestions — no extra configuration needed.
 
 ---
 
