@@ -1,19 +1,7 @@
-# Rooma Claude - Project Configuration
+# Rooma Claude
 
-## Project Overview
-<!-- Describe the project here -->
+A collection of Claude tools built on software engineering principles.
+Tools are organized by domain prefix. See `.claude/registry.md` for the full index.
 
-## Stack
-<!-- e.g., Next.js 15, TypeScript, Prisma, PostgreSQL -->
-
-## Key Conventions
-<!-- Naming, file structure, coding style -->
-
-## Important Paths
-<!-- Critical files and directories -->
-
-## References
-- Agents: @.claude/agents/
-- Commands: @.claude/commands/
-- Skills: @.claude/skills/
-- Templates: @.claude/templates/
+## Domains
+- `api-*` — API lifecycle, design, governance, and change management
