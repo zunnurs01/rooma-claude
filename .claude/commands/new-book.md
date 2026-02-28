@@ -62,7 +62,7 @@ State the proposed tool list and wait for confirmation before creating any files
 
 ## Step 3 — Create Skills (lean)
 
-For each skill, create `skills/{prefix}-{topic}/skill.md`.
+For each skill, create `.claude/skills/{prefix}-{topic}/skill.md`.
 
 **Token budget: ≤ 50 lines per skill. No exceptions.**
 
@@ -92,13 +92,13 @@ tags: [{tag1}, {tag2}, {tag3}]
 > Full detail: `@{prefix}-{agent}` or `/{prefix}-{command}`
 ```
 
-After creating all skills, verify: `wc -l skills/*/skill.md` — each must be ≤ 50 lines.
+After creating all skills, verify: `wc -l .claude/skills/*/skill.md` — each must be ≤ 50 lines.
 
 ---
 
 ## Step 4 — Create Agents (full detail, lazy-loaded)
 
-For each agent, create `agents/{prefix}-{role}.md`.
+For each agent, create `.claude/agents/{prefix}-{role}.md`.
 
 No line limit — agents only load when explicitly called.
 
@@ -153,7 +153,7 @@ Prime directives:
 
 ## Step 5 — Create Commands (full detail, lazy-loaded)
 
-For each command, create `commands/{prefix}-{action}.md`.
+For each command, create `.claude/commands/{prefix}-{action}.md`.
 
 Follow this exact structure:
 
@@ -193,7 +193,7 @@ description: [One sentence: what this command produces.]
 
 ## Step 6 — Create Templates (full detail, never auto-loaded)
 
-For each template, create `templates/{prefix}-{artifact}.md`.
+For each template, create `.claude/templates/{prefix}-{artifact}.md`.
 
 Follow this exact structure:
 
