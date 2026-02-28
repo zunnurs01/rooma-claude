@@ -85,3 +85,4 @@ Use `/new-book` to start each new domain.
 - After API Design, natural next: **System Design** → **Backend Performance** → **Code Review**
 - Prefix must be unique and not a substring of another (e.g., avoid `api` if `api-` exists)
 - Say `new book: [domain] [prefix]` to start any item above
+- **Start a new session after each book completes** — context accumulates across a book's tool-creation steps and will drain tokens quickly in the next book. A fresh session resets the context window at zero cost.

@@ -237,6 +237,7 @@ Before declaring the book complete:
 - [ ] Every command ends with `**Executing command...**` block
 - [ ] Every template uses `[PLACEHOLDER]` for fill-in values
 - [ ] No `@`-imports added to `CLAUDE.md` (templates stay lazy)
+- [ ] **Start a new Claude session before the next book** — context accumulated during tool creation drains tokens. A fresh session costs nothing and resets the window.
 
 ---
 
