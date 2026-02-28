@@ -8,3 +8,4 @@ Tools are organized by domain prefix. See `.claude/registry.md` for the full ind
 - `react-*` — React component patterns, performance, and rendering
 - `ui-*` — UI design: visual hierarchy, color systems, typography, and polish
 - `evo-*` — Evolutionary architecture: fitness functions, coupling, and incremental change
+- `dso-*` — DevSecOps: shift-left security, pipeline hardening, secrets management, threat modeling

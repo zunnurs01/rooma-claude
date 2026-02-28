@@ -22,6 +22,7 @@ Navigation index for all Claude tools in this project.
 | `react-` | React component patterns, performance, rendering | Book 2 |
 | `ui-` | UI design: hierarchy, color, typography, polish | Book 3 |
 | `evo-` | Evolutionary architecture: fitness functions, coupling, incremental change | Book 4 |
+| `dso-` | DevSecOps: shift-left security, pipeline hardening, secrets management, threat modeling | Book 5 |
 
 ---
 
@@ -151,6 +152,37 @@ Navigation index for all Claude tools in this project.
 |---|---|
 | `.claude/templates/evo-fitness-function.md` | Fitness function definition scaffold |
 | `.claude/templates/evo-adr.md` | Evolutionary Architecture Decision Record |
+
+---
+
+## Book 5 — The DevSecOps Playbook
+
+### Skills (auto-loaded, lean)
+| Skill | Triggers on |
+|---|---|
+| `dso-shift-left` | SAST, DAST, SCA, dependency scanning, pipeline security gates |
+| `dso-secrets` | Hardcoded credentials, env vars, vault, secret rotation |
+| `dso-compliance` | SOC 2, NIST, CIS, IaC scanning, policy-as-code, audit evidence |
+
+### Agents (on-demand)
+| Agent | Use when |
+|---|---|
+| `@dso-auditor` | Full DevSecOps posture audit — scored report across 6 dimensions |
+| `@dso-threat-modeler` | STRIDE threat modeling for a system, component, or data flow |
+| `@dso-pipeline-hardener` | Hardening a CI/CD pipeline config with security gates |
+
+### Commands (on-demand)
+| Command | Use when |
+|---|---|
+| `/dso-audit [target]` | Produce a scored DevSecOps posture report |
+| `/dso-threat-model [component]` | Generate a STRIDE threat model |
+| `/dso-harden [pipeline-file]` | Emit a hardened pipeline config with security gates |
+
+### Templates (on-demand)
+| Template | Use for |
+|---|---|
+| `.claude/templates/dso-threat-model.md` | STRIDE threat model scaffold |
+| `.claude/templates/dso-pipeline-gates.md` | Security gates reference for CI/CD pipelines |
 
 ---
 
