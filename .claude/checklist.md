@@ -46,7 +46,7 @@ Use `/new-book` to start each new domain.
 - [ ] **Frontend** — `fe-` — rendering, state, performance
 - [ ] **JavaScript** — `js-` — language patterns, async, modules
 - [ ] **TypeScript** — `ts-` — types, generics, configuration
-- [ ] **React** — `react-` — components, state, patterns
+- [x] **React** — `react-` — ✅ Book 2 complete
 - [ ] **Next.js** — `next-` — routing, rendering, deployment
 - [ ] **Vue** — `vue-` — composition API, reactivity
 - [ ] **Angular** — `ng-` — modules, DI, RxJS

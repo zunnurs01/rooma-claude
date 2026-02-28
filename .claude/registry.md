@@ -19,7 +19,7 @@ Navigation index for all Claude tools in this project.
 | Prefix | Domain | Source |
 |---|---|---|
 | `api-` | API lifecycle, design, governance | Book 1 |
-| *(next)* | *(next book domain)* | Book 2 |
+| `react-` | React component patterns, performance, rendering | Book 2 |
 
 ---
 
@@ -55,6 +55,38 @@ Navigation index for all Claude tools in this project.
 | `.claude/templates/changelog.md` | API changelog format |
 | `.claude/templates/adr.md` | API Decision Record |
 | `.claude/templates/deprecation-notice.md` | Full deprecation package |
+
+---
+
+## Book 2 — Fluent React
+
+### Skills (auto-loaded, lean)
+| Skill | Triggers on |
+|---|---|
+| `react-patterns` | Component design, hooks, composition, JSX |
+| `react-perf` | Performance, memo, lazy, Suspense, profiling |
+| `react-rendering` | Rendering models, concurrent features, server components |
+
+### Agents (on-demand)
+| Agent | Use when |
+|---|---|
+| `@react-architect` | Designing component structure and state topology |
+| `@react-optimizer` | Diagnosing and fixing React performance issues |
+| `@react-reviewer` | Reviewing components for correctness, patterns, accessibility |
+
+### Commands (on-demand)
+| Command | Use when |
+|---|---|
+| `react-component [description]` | Scaffold a typed React component |
+| `react-hook [description]` | Design a custom hook |
+| `react-optimize [component]` | Analyze and produce an optimization plan |
+
+### Templates (on-demand)
+| Template | Use for |
+|---|---|
+| `.claude/templates/react-component.md` | Functional component scaffold (TypeScript + hooks) |
+| `.claude/templates/react-hook.md` | Custom hook scaffold |
+| `.claude/templates/react-perf-checklist.md` | Performance optimization checklist |
 
 ---
 

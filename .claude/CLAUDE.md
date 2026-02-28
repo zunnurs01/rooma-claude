@@ -5,3 +5,4 @@ Tools are organized by domain prefix. See `.claude/registry.md` for the full ind
 
 ## Domains
 - `api-*` — API lifecycle, design, governance, and change management
+- `react-*` — React component patterns, performance, and rendering
