@@ -9,16 +9,18 @@ Guides the creation of a complete, correctly structured tool set for a new book 
 
 ## Usage
 
+Tell Claude directly — no slash syntax needed:
+
 ```
-/new-book [domain-name] [prefix]
+new book: [domain-name] [prefix]
 ```
 
 ## Examples
 
 ```
-/new-book "System Design" sys
-/new-book "Domain-Driven Design" ddd
-/new-book "API Security in Practice" apisec
+new book: System Design sys
+new book: Domain-Driven Design ddd
+new book: API Security in Practice apisec
 ```
 
 ---

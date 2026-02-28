@@ -62,7 +62,7 @@ Navigation index for all Claude tools in this project.
 
 | Command | Use when |
 |---|---|
-| `/new-book [domain] [prefix]` | Starting tools for a new book — enforces all structure and token rules |
+| `new book: [domain] [prefix]` | Starting tools for a new book — enforces all structure and token rules |
 
 Scaffold formats: `.claude/templates/scaffold.md`
 
