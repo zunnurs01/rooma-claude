@@ -21,6 +21,7 @@ Navigation index for all Claude tools in this project.
 | `api-` | API lifecycle, design, governance | Book 1 |
 | `react-` | React component patterns, performance, rendering | Book 2 |
 | `ui-` | UI design: hierarchy, color, typography, polish | Book 3 |
+| `evo-` | Evolutionary architecture: fitness functions, coupling, incremental change | Book 4 |
 
 ---
 
@@ -119,6 +120,37 @@ Navigation index for all Claude tools in this project.
 |---|---|
 | `.claude/templates/ui-color-scale.md` | HSL color scale scaffold (50–900, CSS + Tailwind) |
 | `.claude/templates/ui-spacing-scale.md` | Spacing and type scale scaffold |
+
+---
+
+## Book 4 — Building Evolutionary Architectures
+
+### Skills (auto-loaded, lean)
+| Skill | Triggers on |
+|---|---|
+| `evo-fitness` | fitness functions, architectural tests, quality gates, measurable characteristics |
+| `evo-coupling` | component dependencies, modularity, afferent/efferent coupling, connascence |
+| `evo-change` | incremental change, strangler fig, schema migration, deployment strategies |
+
+### Agents (on-demand)
+| Agent | Use when |
+|---|---|
+| `@evo-assessor` | Auditing a system for evolutionary fitness — gaps, coupling hotspots, risk areas |
+| `@evo-fitness-designer` | Designing fitness functions for a specific architectural characteristic |
+| `@evo-migrator` | Planning an incremental architectural migration with rollback |
+
+### Commands (on-demand)
+| Command | Use when |
+|---|---|
+| `/evo-assess [system]` | Score a system's evolutionary readiness |
+| `/evo-fitness [concern]` | Generate fitness functions for a named architectural concern |
+| `/evo-migrate [change]` | Produce a step-by-step incremental migration plan |
+
+### Templates (on-demand)
+| Template | Use for |
+|---|---|
+| `.claude/templates/evo-fitness-function.md` | Fitness function definition scaffold |
+| `.claude/templates/evo-adr.md` | Evolutionary Architecture Decision Record |
 
 ---
 
