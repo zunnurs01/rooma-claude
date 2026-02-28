@@ -1,6 +1,6 @@
 ---
 name: idea-scout
-description: Scans GitHub, npm, and the web for existing solutions and returns a 4-dimension Reality Report with a BUILD / DIFFERENTIATE / ADOPT / FORK verdict before writing any code.
+description: "Scans GitHub, npm, and the web for existing solutions and returns a 4-dimension Reality Report with a BUILD / DIFFERENTIATE / ADOPT / FORK verdict before writing any code.\nTRIGGER when: user says \"build me\", \"create a\", \"make a\", \"write a script\", \"new project\", \"I want to build\", \"let's create\", or any request to scaffold or start something from scratch.\nDO NOT TRIGGER when: modifying existing code, fixing bugs, refactoring, adding features to an in-progress project, or documentation tasks."
 ---
 
 # /idea-scout Command

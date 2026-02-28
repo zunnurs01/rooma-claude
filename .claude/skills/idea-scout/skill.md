@@ -1,7 +1,6 @@
 ---
 name: idea-scout
-description: Activates when a new project, tool, feature, or script is about to be built; searches for existing solutions before any code is written.
-auto_invoke: true
+description: "Scans GitHub, npm, and the web for existing solutions before any new project is built. Produces a Reality Report with 4-dimension scoring and a BUILD / DIFFERENTIATE / ADOPT / FORK verdict.\nTRIGGER when: user says \"build me\", \"create a\", \"make a\", \"write a script\", \"new project\", \"I want to build\", \"let's create\", or any request to scaffold or start something from scratch.\nDO NOT TRIGGER when: modifying existing code, fixing bugs, refactoring, adding features to an in-progress project, or documentation tasks."
 tags: [pre-build, idea-validation, research]
 ---
 
