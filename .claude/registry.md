@@ -23,6 +23,7 @@ Navigation index for all Claude tools in this project.
 | `ui-` | UI design: hierarchy, color, typography, polish | Book 3 |
 | `evo-` | Evolutionary architecture: fitness functions, coupling, incremental change | Book 4 |
 | `dso-` | DevSecOps: shift-left security, pipeline hardening, secrets management, threat modeling | Book 5 |
+| `git-` | Git version control: branching, history, remotes, internals, and customization | Book 6 |
 
 ---
 
@@ -183,6 +184,44 @@ Navigation index for all Claude tools in this project.
 |---|---|
 | `.claude/templates/dso-threat-model.md` | STRIDE threat model scaffold |
 | `.claude/templates/dso-pipeline-gates.md` | Security gates reference for CI/CD pipelines |
+
+---
+
+## Book 6 — Pro Git
+
+### Skills (auto-loaded, lean)
+| Skill | Triggers on |
+|---|---|
+| `git-branching` | branch strategies, merging, rebasing, conflict resolution |
+| `git-history` | commit hygiene, log, reflog, bisect, rewriting history |
+| `git-remotes` | fetch/pull/push, remote tracking, distributed workflows |
+| `git-internals` | objects (blob/tree/commit/tag), refs, packfiles, plumbing vs porcelain |
+
+### Agents (on-demand)
+| Agent | Use when |
+|---|---|
+| `@git-strategist` | Designing a branching model or workflow for a project/team |
+| `@git-historian` | Auditing or repairing commit history, planning a rebase/cleanup |
+| `@git-collaborator` | Planning remote collaboration, upstream PRs, distributed team workflows |
+| `@git-internals-explorer` | Deep-diving into Git objects, refs, packfiles, plumbing commands |
+| `@git-configurator` | Generating .gitconfig, .gitattributes, or hooks for a policy concern |
+
+### Commands (on-demand)
+| Command | Use when |
+|---|---|
+| `/git-branch [scenario]` | Recommend and scaffold a branching model |
+| `/git-history [branch]` | Inspect and produce a history cleanup plan |
+| `/git-workflow [team]` | Generate a distributed collaboration workflow guide |
+| `/git-internals [object/concept]` | Trace a Git object or concept through plumbing commands |
+| `/git-config [concern]` | Generate .gitconfig, hooks, or .gitattributes for a concern |
+
+### Templates (on-demand)
+| Template | Use for |
+|---|---|
+| `.claude/templates/git-branch-model.md` | Branching model scaffold (main/develop/feature/hotfix/release) |
+| `.claude/templates/git-commit-convention.md` | Commit message convention and hygiene rules |
+| `.claude/templates/git-hooks.md` | Client/server hook scaffolds with common gates |
+| `.claude/templates/git-config.md` | .gitconfig + .gitattributes scaffold |
 
 ---
 

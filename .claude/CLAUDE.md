@@ -9,3 +9,4 @@ Tools are organized by domain prefix. See `.claude/registry.md` for the full ind
 - `ui-*` — UI design: visual hierarchy, color systems, typography, and polish
 - `evo-*` — Evolutionary architecture: fitness functions, coupling, and incremental change
 - `dso-*` — DevSecOps: shift-left security, pipeline hardening, secrets management, threat modeling
+- `git-*` — Git version control: branching, history, remotes, internals, and customization
