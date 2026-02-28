@@ -19,6 +19,8 @@ Use `/new-book` to start each new domain.
 
 ### Architecture & Design
 - [x] **API Design** — `api-` — ✅ Book 1 complete
+- [x] **Refactoring UI** — `ui-` — ✅ Book 3 complete (visual hierarchy, color, typography, polish)
+- [x] **Evolutionary Architecture** — `evo-` — ✅ Book 4 complete (fitness functions, coupling, incremental change)
 - [ ] **System Design** — `sys-` — scalability, patterns, trade-offs
 - [ ] **Design and Architecture** — `arch-` — principles, patterns, clean architecture
 - [ ] **Software Architect** — `sa-` — decision-making, documentation, governance
@@ -27,7 +29,7 @@ Use `/new-book` to start each new domain.
 ### Core Engineering
 - [ ] **Computer Science** — `cs-` — fundamentals, complexity, theory
 - [ ] **Data Structures & Algorithms** — `dsa-` — problem-solving patterns
-- [ ] **Git and GitHub** — `git-` — branching, workflows, collaboration
+- [x] **Git and GitHub** — `git-` — ✅ Book 6 complete (branching, history, remotes, internals, customization)
 
 ### Backend
 - [ ] **Backend** — `be-` — APIs, auth, databases, caching, queues
@@ -54,7 +56,7 @@ Use `/new-book` to start each new domain.
 
 ### DevOps & Cloud
 - [ ] **DevOps** — `devops-` — CI/CD, IaC, monitoring, SRE
-- [ ] **DevSecOps** — `devsec-` — shift-left security, scanning, compliance
+- [x] **DevSecOps** — `dso-` — ✅ Book 5 complete (shift-left security, pipeline hardening, secrets, threat modeling)
 - [ ] **AWS** — `aws-` — services, architecture, cost
 - [ ] **Terraform** — `tf-` — IaC patterns, state, modules
 - [ ] **Linux** — `linux-` — shell, processes, networking
