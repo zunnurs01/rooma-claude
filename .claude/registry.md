@@ -24,6 +24,7 @@ Navigation index for all Claude tools in this project.
 | `evo-` | Evolutionary architecture: fitness functions, coupling, incremental change | Book 4 |
 | `dso-` | DevSecOps: shift-left security, pipeline hardening, secrets management, threat modeling | Book 5 |
 | `git-` | Git version control: branching, history, remotes, internals, and customization | Book 6 |
+| `idea-` | Pre-build reality check: scan for existing solutions before writing new project code | Book 7 |
 
 ---
 
@@ -222,6 +223,30 @@ Navigation index for all Claude tools in this project.
 | `.claude/templates/git-commit-convention.md` | Commit message convention and hygiene rules |
 | `.claude/templates/git-hooks.md` | Client/server hook scaffolds with common gates |
 | `.claude/templates/git-config.md` | .gitconfig + .gitattributes scaffold |
+
+---
+
+## Book 7 — Idea Scout
+
+### Skills (auto-loaded, lean)
+| Skill | Triggers on |
+|---|---|
+| `idea-scout` | "build me", "create a", "new project", "write a script", any from-scratch request |
+
+### Agents (on-demand)
+| Agent | Use when |
+|---|---|
+| `@idea-scout` | Full reality check before starting a new project — 4-dimension scored report |
+
+### Commands (on-demand)
+| Command | Use when |
+|---|---|
+| `/idea-scout [idea]` | Run a reality check on any new project or tool idea |
+
+### Templates (on-demand)
+| Template | Use for |
+|---|---|
+| `.claude/templates/idea-scout-report.md` | Reality Report scaffold with scoring rubric |
 
 ---
 
